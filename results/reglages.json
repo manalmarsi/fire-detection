@@ -1,0 +1,37 @@
+{
+  "Regle sans IA": {
+    "alpha": 1,
+    "k": 1,
+    "seuil_1pct": 0.28038835525512695,
+    "seuil_01pct": 0.3843934237957001,
+    "rappel_validation": 0.9712586719524281
+  },
+  "VAE seul, score simple": {
+    "alpha": 0,
+    "k": 20,
+    "seuil_1pct": 0.45726877450942993,
+    "seuil_01pct": 0.5852335095405579,
+    "rappel_validation": 0.08126858275520317
+  },
+  "VAE seul, score spectral": {
+    "alpha": 1.5,
+    "k": 4,
+    "seuil_1pct": 0.2648470997810364,
+    "seuil_01pct": 0.48444047570228577,
+    "rappel_validation": 0.9217046580773043
+  },
+  "VAE-WGAN, score simple": {
+    "alpha": 0,
+    "k": 20,
+    "seuil_1pct": 0.4582902193069458,
+    "seuil_01pct": 0.592025637626648,
+    "rappel_validation": 0.08225966303270565
+  },
+  "VAE-WGAN, score spectral": {
+    "alpha": 1.5,
+    "k": 4,
+    "seuil_1pct": 0.26279476284980774,
+    "seuil_01pct": 0.48997431993484497,
+    "rappel_validation": 0.9226957383548068
+  }
+}

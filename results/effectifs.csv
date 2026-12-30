@@ -1,0 +1,4 @@
+partition,incendies,images,patches,patches_avec_feu,patches_annotes_main,dont_feu_main
+train,18,1470,11760,0,0,0
+val,3,246,15327,1009,0,0
+test,4,432,27599,1098,14887,694
